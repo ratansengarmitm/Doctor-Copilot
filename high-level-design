@@ -1,0 +1,63 @@
+┌──────────────────────────────────────────────┐
+│               CONSULTATION ROOM              │
+├──────────────────────────────────────────────┤
+│                                              │
+│ Patient ⇄ Doctor Conversation                │
+│                                              │
+└─────────────────┬────────────────────────────┘
+                  │
+                  ▼
+┌──────────────────────────────────────────────┐
+│       AUDIO CAPTURE APPLICATION              │
+├──────────────────────────────────────────────┤
+│ Mobile App                                   │
+│ Tablet App                                   │
+│ Clinic Workstation                           │
+└─────────────────┬────────────────────────────┘
+                  │
+                  ▼
+┌──────────────────────────────────────────────┐
+│      SPEECH-TO-TEXT SERVICE                  │
+├──────────────────────────────────────────────┤
+│ Azure AI Speech                              │
+│ OpenAI Whisper                               │
+│ Medical Vocabulary Recognition               │
+└─────────────────┬────────────────────────────┘
+                  │
+                  ▼
+┌──────────────────────────────────────────────┐
+│      MEDICAL AI COPILOT ENGINE               │
+├──────────────────────────────────────────────┤
+│                                              │
+│ Symptom Identification                       │
+│ Diagnosis Extraction                         │
+│ Medication Recognition                       │
+│ Clinical Note Generation                     │
+│ ICD-10 Mapping                               │
+│ Medical Coding                               │
+│ Follow-up Recommendations                    │
+│ Risk Detection                               │
+│ Drug Interaction Validation                  │
+│ Patient Education Generation                 │
+│                                              │
+└─────────────────┬────────────────────────────┘
+                  │
+                  ▼
+┌──────────────────────────────────────────────┐
+│      DOCTOR REVIEW & APPROVAL                │
+├──────────────────────────────────────────────┤
+│                                              │
+│ Edit Summary                                 │
+│ Verify Diagnosis                             │
+│ Verify Prescription                          │
+│ Approve Communication                        │
+│                                              │
+└─────────────────┬────────────────────────────┘
+                  │
+      ┌───────────┼────────────┐
+      │           │            │
+      ▼           ▼            ▼
+┌──────────┐ ┌──────────┐ ┌──────────┐
+│ EHR/EMR  │ │ Email    │ │ SMS/App  │
+│ Update   │ │ Delivery │ │ Alert    │
+└──────────┘ └──────────┘ └──────────┘
